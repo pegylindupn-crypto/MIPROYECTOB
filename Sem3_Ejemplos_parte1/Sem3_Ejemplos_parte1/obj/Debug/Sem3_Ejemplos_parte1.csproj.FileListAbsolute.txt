@@ -1,0 +1,7 @@
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\bin\Debug\Sem3_Ejemplos_parte1.exe.config
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\bin\Debug\Sem3_Ejemplos_parte1.exe
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\bin\Debug\Sem3_Ejemplos_parte1.pdb
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\obj\Debug\Sem3_Ejemplos_parte1.csproj.AssemblyReference.cache
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\obj\Debug\Sem3_Ejemplos_parte1.csproj.CoreCompileInputs.cache
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\obj\Debug\Sem3_Ejemplos_parte1.exe
+D:\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\Sem3_Ejemplos_parte1\obj\Debug\Sem3_Ejemplos_parte1.pdb
